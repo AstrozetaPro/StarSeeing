@@ -1,0 +1,11 @@
+# Only release files belong in this repository. Local forecasts can include locations.
+/*
+!/.gitignore
+!/README.md
+!/Seeing.html
+!/Seeing-service.py
+!/Start-Seeing.command
+!/validation.csv
+!/visible.csv
+!/infrared.csv
+!/verify.py
